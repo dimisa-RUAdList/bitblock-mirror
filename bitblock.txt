@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: S0roF7IXxnpju76Da0ejIQ
-! Version: 202611281222
+! Checksum: CjFUT8I0RaWX2zc7V07z8Q
+! Version: 202611282023
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 28 Nov 2026 12:22 UTC
+! Last modified: 28 Nov 2026 20:23 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1588,6 +1588,7 @@ kinoakter.net##.leftblok_contener > div[style^="margin-bottom"]
 mir-ved.ru##.leftcol > noindex + div ~ *
 mipped.com##.leftside-social
 myweekend.ru##.lenta_network_share
+libertycity.net,libertycity.ru,vgtimes.com,vgtimes.ru##.lft-soc
 business-gazeta.ru##.lightning-news__telegram
 webtous.ru##.like
 fiteria.ru##.like-article > h4
@@ -1809,6 +1810,8 @@ takiedela.ru##.np-socials
 bobr.by##.null-share__block
 inforuss.info,lentaruss.ru,smiruss.ru##.nv-aside-social-wrapper
 dracon-zet.ru##.nv-html-content
+nikvesti.com##.nv-share
+nikvesti.com##.nv-socials
 news.online.ua##.o-card__share
 1plus1.video##.o-share-control
 1plus1.video##.o-share-table-cell-right
@@ -2724,6 +2727,7 @@ vashdosug.ru##.vd-header__share > [class]
 poembook.ru##.verse-view__share
 mentoday.ru,techinsider.ru,thevoicemag.ru##.vertical-video__like-button
 mentoday.ru,techinsider.ru,thevoicemag.ru##.vertical-video__share-button
+libertycity.net,libertycity.ru,vgtimes.com,vgtimes.ru##.vft-cta
 sport.ua##.viber
 1plus1.video##.video-comments
 yapolitic.ru##.video-opis-knop
@@ -7733,6 +7737,12 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+shelter.in.ua##[data-ad-slot]
+uakino-hd.com##body:not(#id):style(padding-top: 0 !important)
+igromania.ru##html.is-mobile [class^="MaterialsManufacturerPage_infiniteWrap"] > div[class^="InfiniteScrollWrap_content"] > div[style^="margin-bottom:"] ~ div[style^="margin-bottom:"]
+libertycity.*,vgtimes.*##+js(href-sanitizer, [href*="url=https"], ?url)
+libertycity.*,vgtimes.*##+js(prevent-setTimeout, ad_fullscreen_shown)
+!
 euroauto.ru##.ad__badges
 7kanal.co.il##.banner-top
 rutube.ru##.cookie-snackbar-module__snackbar
@@ -7746,7 +7756,6 @@ rutube.ru##.promocode-disable-ad-24hours-topline-banner-module__wrapper
 popcornnews.ru##.vertical-banner
 rutube.ru##.wdp-system-notifications-toaster-module__root
 2gis.ru,2gis.*###vpn-popup
-shelter.in.ua##[data-ad-slot]
 oil-club.ru##[data-blocktitle^="Реклама"]
 oil-club.ru##[data-ips-ad]
 gamegpu.com,overclockers.ua##a[href*="://allo.ua/"]:style(pointer-events: none !important; color: inherit !important)
@@ -7778,6 +7787,9 @@ profinance.ru##main.markets-layout > .content-grid > aside
 !
 ! сетевые правила
 ! news
+?from=$document,xmlhttprequest,removeparam=from,domain=libertycity.net|libertycity.ru|vedomosti.ru|vgtimes.com|vgtimes.ru
+||digitalcaramel.com/caramel.sdk.js
+!
 ?source=liveball.$popup,domain=liveball.im|liveball.sx
 ||cdn.lbs.pw/st/
 ||lbs.pw/liveball/img/bc/
