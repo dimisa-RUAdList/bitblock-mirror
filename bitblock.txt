@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: bdhLYYO57B0SN67faPTHkg
-! Version: 202611291903
+! Checksum: R/e2295sps+gpjZ16J7PSw
+! Version: 202611292332
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 29 Nov 2026 19:03 UTC
+! Last modified: 29 Nov 2026 23:32 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -7798,6 +7798,7 @@ profinance.ru##main.markets-layout > .content-grid > aside
 ?from=$document,xmlhttprequest,removeparam=from,domain=libertycity.net|libertycity.ru|vedomosti.ru|vgtimes.com|vgtimes.ru
 ||campaigns.computerra.ru/
 ||digitalcaramel.com/caramel.sdk.js
+||liveball.*/vast$xmlhttprequest
 ||vgtimes.ru/*?zones=$xmlhttprequest
 ||yummyani.me/assets/AdBlock
 !
