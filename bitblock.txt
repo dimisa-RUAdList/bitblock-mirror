@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: UjZFsC8X5USlUcqarO8Nig
-! Version: 202612080452
+! Checksum: K5YeJXtAIWunTT9PNsfyhQ
+! Version: 202612081622
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 08 Dec 2026 04:52 UTC
+! Last modified: 08 Dec 2026 16:22 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -2321,7 +2321,7 @@ bfm.ru##.social-buttons > a
 appstorrent.ru,newsland.com##.social-card
 peterburg2.ru##.social-chanels
 anidub.com,nn.ru##.social-cont
-banki24.by,russiatoday.ru,stmods.org,xenforo.info##.social-container
+banki24.by,russiatoday.ru,stmods.org,tochka.net,xenforo.info##.social-container
 okino.ua##.social-customize
 meteovesti.ru##.social-descr
 pravda.ru##.social-desktop
@@ -2330,6 +2330,7 @@ uatv.ua##.social-entry
 politros.com##.social-foot-title
 tonkosti.ru##.social-friends
 ua.news##.social-group > a
+povarenok.ru##.social-groups
 zi.ua##.social-header-icos
 4eva.ru,darada.co##.social-header-wrap
 bragazeta.ru,hronikers.com##.social-icon
@@ -3091,10 +3092,10 @@ interfax.ru,sport-interfax.ru##a[title^="Интерфакс в "]
 forbes.ru##a[title^="Подпишитесь на нас"]
 baby.ru##a[title^="Телеграм"]
 360.ru##a[type="button"][style^="--icon-color:"]
-ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win##.has-brand .b-collection__blockinfo__social_holder_wrapper
-ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win##.has-brand .b-post__social_holder > div
-ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win##.has-brand .b-tg__wrapper
-ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win##.has-brand .vk-group
+ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win,zip##.has-brand .b-collection__blockinfo__social_holder_wrapper
+ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win,zip##.has-brand .b-post__social_holder > div
+ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win,zip##.has-brand .b-tg__wrapper
+ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win,zip##.has-brand .vk-group
 afisha.yandex.ru,afisha.yandex.*##div[data-component="Footer_Socials"]
 dp.ru##app-article-social-discussion
 bet.ua##app-follow-us
@@ -3410,7 +3411,8 @@ epscape.*##.block > div > [href$="/epscape"]
 epscape.*##.main-telegram-schedule-button
 epscape.*##article > .post__body ~ div .items-center > span
 fanserial.*,fanserial.сс,1fanserials.ru,myfanserial.net##.novelty-banner
-filmix.*,filmix.gg,filmix.date,filmix.life,filmix.pub,filmix.tech##.android-telegram-main
+filmix.*,filmix.gg##.android-telegram-main
+filmix.*,filmix.gg##.filmix-telegram
 zmi.ck.ua##footer .b1
 zmi.ck.ua##footer .b2
 ctv7.ru##footer .btn_soc
@@ -6725,10 +6727,10 @@ holod.media##a[href^="https://youngandugly.com/"]
 nnm-club.me,nnmclub.ro,nnmclub.to##a[href^="rss.php"]
 nnm-club.me,nnmclub.ro,nnmclub.to##a[onclick="return toggle_new_year();"]
 chytomo.com##a[title="DONATE"]
-ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win##.has-brand .b-content__main [style^="height: 250px;"][style*="width: 680px;"]
-ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win##.has-brand .b-dwnapp
-ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win##.has-brand .b-prem-button
-ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win##.has-brand .b-tophead__subscribe-dropdown
+ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win,zip##.has-brand .b-content__main [style^="height: 250px;"][style*="width: 680px;"]
+ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win,zip##.has-brand .b-dwnapp
+ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win,zip##.has-brand .b-prem-button
+ac,ag,biz,buzz,by,city,club,co,com,fi,hdrezka.*,in,ink,kim,la,loan,me,name,net,org,pub,rest,rezka.*,run,sb,sh,si,so,space,su,today,tv,vip,website,win,zip##.has-brand .b-tophead__subscribe-dropdown
 thebell.io##app-adfox-top
 dp.ru##app-article-signup-newsletters
 thebell.io##app-bottom-sticky-dialog
@@ -7000,7 +7002,7 @@ pikabu.ru##div[style^="position: fixed; left: 0px;"]
 outlook.live.com##div[tabindex][role="region"][aria-label] > div + div > div > .ms-FocusZone ~ div[class]:not([role]) > button
 youla.ru#?#div[width="0.25"]:-abp-has(> div > a[href*=".com/"][href*="/app"][title][target="_blank"])
 socportal.info##div[x-lazyload*="g-ytsubscribe"]
-filmix.*,filmix.gg,filmix.date,filmix.life,filmix.pub,filmix.tech###dle-content > article ~ div a[href$="/pro.html"]
+filmix.*,filmix.gg###dle-content > article ~ div a[href$="/pro.html"]
 vinnitsa.info##footer + div[class] + div[class]
 v-variant.com.ua#?#footer > .container > div:-abp-has(> [href$="/membership/"])
 nplus1.ru##footer > .fixed
@@ -7759,6 +7761,7 @@ profinance.ru##.andromeda-crown
 profinance.ru##.andromeda-spread:style(all: inherit !important)
 sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.b-main__new > div > a[href^="/oxita/"]
+livacha.com##.bottom-0[title*="реклам"]
 rknweb.ru##.btn-help
 byxatab.org##.ggkod-side-topup
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.l-content > div > a[target="_blank"] > img
@@ -7766,13 +7769,14 @@ defence-ua.com##.mdtextad
 profinance.ru##.page-shell:style(padding-top: 0 !important)
 profinance.ru##[aria-label^="Реклама"]
 sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
-sb##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
-sb##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:style(padding-top: 0 !important; background-color: inherit !important)
+sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
+sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:style(padding-top: 0 !important; background-color: inherit !important)
 2ip.ua##div[class*="adsense"]
 mydash.ru#?#div[class*="lot_"]:-abp-has(> article > [class*="_adMarker_"])
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
 anti-malware.ru##div[class^="searchbar"][style^="background-color:"]
+livacha.com##div[id^="adv-"]
 mail.yandex.*##[id^="js-mail-"][id$="-content-header"] > div ~ div:not([data-testid]):style(min-height: 0 !important; margin-top: unset !important)
 mail.yandex.*##div[class^="PageLayout-m__body-"] [data-testid="layout-main"] ~ div:not(:empty):style(display: none !important)
 sosalkino.guru,sosalkino.*##.jvpn-banner
