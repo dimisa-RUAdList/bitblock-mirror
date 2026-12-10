@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 7VnYB7GS6Ll7uztJYpI3sA
-! Version: 202612091433
+! Checksum: NpGROFH14fWuLRFGl9rX/g
+! Version: 202612100503
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 09 Dec 2026 14:33 UTC
+! Last modified: 10 Dec 2026 05:03 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1830,6 +1830,7 @@ bombardir.ru##.online-sharing
 depo.ua#?#.openPost-more:-abp-has(> p > a[href*="facebook.com"])
 depo.ua##.openPost-social
 politikus.ru##.order-first .nav-link
+techora.ru#?#.order-last:-abp-has(> div > [aria-label^="Поделиться"])
 kulturologia.ru##.other-channel
 habinfo.ru,moe-belgorod.ru,moe-kursk.ru,moe-lipetsk.ru,moe-online.ru,moe-tambov.ru,prokuzbass.ru##.other-channels
 2day.kh.ua##.our-soc-network
@@ -2878,7 +2879,7 @@ rg.ru##[aria-label="Наш Telegram"]
 dzen.ru,sportsdzen.ru##[aria-label="Нравится"] ~ [aria-label="Комментарии"] ~ div > button
 mivmeste.info##[aria-label="Панель соцсетей"]
 uznayvse.ru##[aria-label="Поделиться в социальных сетях"]
-2gis.by,2gis.kz,2gis.ru,domclick.ru,kanobu.ru,kommersant.ru,tass.ru,video.sports.ru,wink.ru##[aria-label="Поделиться"]
+2gis.by,2gis.kz,2gis.ru,domclick.ru,kanobu.ru,kommersant.ru,tass.ru,techora.ru,video.sports.ru,wink.ru##[aria-label="Поделиться"]
 rutube.ru##[aria-label="Присоединяйтесь в социальных сетях"]
 afisha.ru##[aria-label="Социальные сети"]
 dzen.ru,sportsdzen.ru##[aria-label] > a[href*=":share?text="]
@@ -6104,6 +6105,8 @@ smotrim.ru##.promo-registration
 klerk.ru##.promoTop-promotion
 metro-cc.ru##.promobanners-middle
 24smi.org##.promocode-logo
+pikabu.ru##.promocodes-menu__categories
+pikabu.ru##.promocodes-menu__trigger
 domru.ru##.promslider
 peers.tv##.pronoslide
 syzran-small.ru,xn----7sbabwosghnf8al4lkj7b.xn--p1ai##.prt > div[class^="clouds"]
@@ -7757,7 +7760,9 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
 defence-ua.com##+js(remove-node-text, script, "Shadow)
+techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
 profinance.ru##.andromeda-crown
 profinance.ru##.andromeda-spread:style(all: inherit !important)
 sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
@@ -7768,7 +7773,10 @@ byxatab.org##.ggkod-side-topup
 cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.l-content > div > a[target="_blank"] > img
 defence-ua.com##.mdtextad
 profinance.ru##.page-shell:style(padding-top: 0 !important)
+techora.ru##[aria-label="Установить приложение"]
 profinance.ru##[aria-label^="Реклама"]
+techora.ru##[data-feed-autoplay-video] > [aria-label*="звук"]
+techora.ru##[data-house-slot]
 sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
 sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
 sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:style(padding-top: 0 !important; background-color: inherit !important)
@@ -7776,6 +7784,7 @@ sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:
 mydash.ru#?#div[class*="lot_"]:-abp-has(> article > [class*="_adMarker_"])
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
 vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
+promokod.pikabu.ru##div[class^="_banner_"]
 sportsdzen.ru##div[class^="news-"][class*="_banner"]
 anti-malware.ru##div[class^="searchbar"][style^="background-color:"]
 livacha.com##div[id^="adv-"]
@@ -7792,6 +7801,7 @@ $removeparam=ref2,domain=sports.ru
 ||digitalcaramel.com^$third-party
 ||profinance.ru/aspnet/ads/
 ||profinance.ru/aspnet/assets/andromeda/
+||techora.ru/api/display/offer?
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
 ! Сюда попадают аккуратно оформленные и не выбивающиеся из общего оформления
