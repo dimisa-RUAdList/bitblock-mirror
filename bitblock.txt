@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: f26pJBSk96AqOJX+fGxMmA
-! Version: 202612120332
+! Checksum: ouhBRjrvNljbtCGRcrtrVg
+! Version: 202612121852
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 12 Dec 2026 03:32 UTC
+! Last modified: 12 Dec 2026 18:52 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1246,6 +1246,7 @@ vgoru.org##.footer > .container > ._grid > div:last-child > div
 znak.com##.footer > .credits:not([id]) > .credits__row
 aldebaran.ru##.footer > .socials
 nashamama.com##.footer > center
+56orb.ru,atas.info,bel.ru,gorod55.ru,inkazan.ru,karelinform.ru,kubanpress.ru,kursdela.biz,mkset.ru,muksun.fm,nashgorod.ru,newizv.ru,newkhakasiya.online,newsnn.ru,newstracker.ru,novostivolgograda.ru,prmira.ru,properm.ru,rosbalt.ru,rostovgazeta.ru,tagilcity.ru,transsibinfo.com,udm-info.ru,vostokmedia.com,zr.media##.footer a.group[target="_blank"]
 newsru.co.il##.footer--icons--social
 hvylya.net##.footer--links
 7days.ru##.footer-7days__social
@@ -1653,8 +1654,8 @@ voennoedelo.com##.materialHashTags + .buttonsBlockHeadline
 kubnews.ru##.material__userhar
 neva.today##.material_vk_comments
 tagilcity.ru##.matter-after > .typo-class
+56orb.ru,atas.info,bel.ru,gorod55.ru,inkazan.ru,karelinform.ru,kubanpress.ru,kursdela.biz,mkset.ru,muksun.fm,nashgorod.ru,newizv.ru,newkhakasiya.online,newsnn.ru,newstracker.ru,novostivolgograda.ru,prmira.ru,properm.ru,rosbalt.ru,rostovgazeta.ru,tagilcity.ru,transsibinfo.com,udm-info.ru,vostokmedia.com,zr.media##.matter-after > a[target="_blank"]
 atas.info,bel.ru##.matter-after > div > .font-bold
-56orb.ru,atas.info,bel.ru,gorod55.ru,inkazan.ru,karelinform.ru,kubanpress.ru,kursdela.biz,mkset.ru,muksun.fm,nashgorod.ru,newizv.ru,newkhakasiya.online,newsnn.ru,newstracker.ru,novostivolgograda.ru,prmira.ru,properm.ru,rosbalt.ru,rostovgazeta.ru,tagilcity.ru,transsibinfo.com,udm-info.ru,vostokmedia.com,zr.media#?#.matter-after > div:-abp-has(> div[class^="Subscribe_subscribe_"])
 bfm.ru##.max
 softline.ru##.max-btn
 volodymyrets.city##.mc-burger-social
@@ -3185,7 +3186,6 @@ sravni.ru#?#button:-abp-has([data-qa="Share"])
 videobel.by##button[aria-label="toggle favorite"]
 dzen.ru##button[aria-label="Поделиться"]
 auto.ru##button[class*="ShareButton"]
-56orb.ru,atas.info,bel.ru,gorod55.ru,inkazan.ru,karelinform.ru,kubanpress.ru,kursdela.biz,mkset.ru,muksun.fm,nashgorod.ru,newizv.ru,newkhakasiya.online,newsnn.ru,newstracker.ru,novostivolgograda.ru,prmira.ru,properm.ru,rosbalt.ru,rostovgazeta.ru,tagilcity.ru,transsibinfo.com,udm-info.ru,vostokmedia.com,zr.media##button[class^="LeftcolSocials"]
 frontend.vh.yandex.ru##button[data-control-name="share"]
 shelter.in.ua##button[data-state="closed"]
 culture.ru##button[title="Поделиться"]
@@ -3934,6 +3934,7 @@ ru##[data-ns-portal] div[class^="mobileApps_"]
 ##[href*="gismeteo.ua"] ~ .gsInformer
 ~getpocket.com##a[href*="//getpocket.com/edit?"]
 ~prytulafoundation.org##a[href*="://prytulafoundation.org/"] > img
+~google.com##a[href*="google.com/preferences/favorites?"][class][target="_blank"]
 ~google.com##a[href*="google.com/preferences/source?"][class][target="_blank"]
 ~whatsapp.com##a[href^="https://api.whatsapp.com/send?text="]
 ~bank.gov.ua##a[href^="https://bank.gov.ua/"][href*="-arm"][style*="background-image:"]
@@ -4739,7 +4740,6 @@ fandom.com###WikiaBar
 5-tv.ru###Zakon
 liveinternet.ru###\:gl_Bar
 iviche.com###__next > .MuiContainer-maxWidthLg
-56orb.ru,atas.info,bel.ru,gorod55.ru,inkazan.ru,karelinform.ru,kubanpress.ru,kursdela.biz,mkset.ru,muksun.fm,nashgorod.ru,newizv.ru,newkhakasiya.online,newsnn.ru,newstracker.ru,novostivolgograda.ru,prmira.ru,properm.ru,rosbalt.ru,rostovgazeta.ru,tagilcity.ru,transsibinfo.com,udm-info.ru,vostokmedia.com,zr.media###__next > [class^="styles_container_"] > div[style^="padding:"]
 culture.ru#?##__next > div > main > div > div:-abp-has(span:-abp-contains(Подпишитесь на рассылку))
 eldorado.ru#?##__next > div[class]:-abp-has(> div[class] > a[href*="Cookie_Policy"])
 aeza.net###__next > section + div:nth-last-child(2)
@@ -7766,58 +7766,15 @@ www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|time
 knigavuhe.org##+js(remove-node-text, script, "Shadow)
 knigavuhe.org##.-recreativ
 gamegpu.com##.vendor-banner-container
-!
-techora.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, playAutomatic)
-fcportables.com##+js(aost, Document.prototype.createElement, inlineScript)
-defence-ua.com##+js(remove-node-text, script, "Shadow)
-techora.ru##+js(set-constant, HTMLVideoElement.prototype.muted, {})
-profinance.ru##.andromeda-crown
-profinance.ru##.andromeda-spread:style(all: inherit !important)
-sports.ru#?#.aside-news-list__item:-abp-has(> [href^="https://conxkq.s.gy/"])
-cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.b-main__new > div > a[href^="/oxita/"]
-gazeta.press,gazeta.ru##.b_footer_popup_widgets
-livacha.com##.bottom-0[title*="реклам"]
-rknweb.ru##.btn-help
-byxatab.org##.ggkod-side-topup
-cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##.l-content > div > a[target="_blank"] > img
-defence-ua.com##.mdtextad
-profinance.ru##.page-shell:style(padding-top: 0 !important)
-allboxing.ru##.side-slot
-allboxing.ru##.strip-wide
-techora.ru##[aria-label="Установить приложение"]
-profinance.ru##[aria-label^="Реклама"]
-techora.ru##[data-feed-autoplay-video] > [aria-label*="звук"]
-techora.ru##[data-house-slot]
-cinemator.top,pb.wtf,pirat.one,piratbit.fun,piratbit.icu,piratbit.org,piratbit.top##[jssor-slider]:style(max-width: 100% !important)
-sovsport.ru##a[href^="/goto/"]
-sports.ru##article.material-list__item[data-link^="https://conxkq.s.gy/"]
-sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"] > [id$="er"]:nth-child(-n+3):style(width: unset !important)
-sb,zip##body[class^="has-brand"][class*=" active-brand"][class*="fixed-header"]:style(padding-top: 0 !important; background-color: inherit !important)
-2ip.ua##div[class*="adsense"]
-mydash.ru#?#div[class*="lot_"]:-abp-has(> article > [class*="_adMarker_"])
-vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] a[rel]:-abp-contains(vk.cc/))
-vk.com,vk.ru#?#div[class]:not([id]) > [role="feed"] > article:-abp-has(> [data-post-id] div:nth-child(2) > div + div > div span[data-role])
-promokod.pikabu.ru##div[class^="_banner_"]
-sportsdzen.ru##div[class^="news-"][class*="_banner"]
-anti-malware.ru##div[class^="searchbar"][style^="background-color:"]
-www.kinopoisk.ru##div[class^="styles_"][class*="opBanner"]
-livacha.com##div[id^="adv-"]
-mail.yandex.*##[id^="js-mail-"][id$="-content-header"] > div ~ div:not([data-testid]):style(min-height: 0 !important; margin-top: unset !important)
-mail.yandex.*##div[class^="PageLayout-m__body-"] [data-testid="layout-main"] ~ div:not(:empty):style(display: none !important)
-sosalkino.guru,sosalkino.*##.jvpn-banner
+2gis.*##+js(set-local-storage-item, onboarding_shown_aiAgentOnboarding, true)
+ya.*,yandex.*##.SerpListFeature > [class*="SerpFeature"] ~ :not([class*="SerpFeature"]):style(display: none !important)
+ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
+ya.ru,yandex.ru,yandex.*##.DirectFeature
+ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
 !
 ! сетевые правила
 ! news
 /akod0p?$third-party,xmlhttprequest
-!
-$document,removeparam=socialAlias,domain=www.kinopoisk.ru
-$removeparam=ref2,domain=sports.ru
-/^https?://(?:www\.)?u-news\.com\.ua/[0-9a-f]{10}\.js\?[0-9]\.[0-9]+$/$script
-||adlook.online^$third-party
-||digitalcaramel.com^$third-party
-||profinance.ru/aspnet/ads/
-||profinance.ru/aspnet/assets/andromeda/
-||techora.ru/api/display/offer?
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
 ! Сюда попадают аккуратно оформленные и не выбивающиеся из общего оформления
@@ -7826,6 +7783,7 @@ $removeparam=ref2,domain=sports.ru
 pastebin.com###abrpm
 soccer.ru#?##main_body > .block:-abp-has(.disabled-block)
 statcounter.com###side-banner
+fcportables.com##+js(aost, Document.prototype.createElement, inlineScript)
 tragtorr.in,tragtorr.info##.blmsg
 kanobu.ru#?#.c-content_right div:-abp-has(> div:-abp-contains(блокировка))
 uniondht.org##.colorAdmin
