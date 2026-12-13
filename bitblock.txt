@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 8cc+6XjUKcaOHtEK3066Hg
-! Version: 202612130742
+! Checksum: YW2Dz1ZjneiiqUvPS321fQ
+! Version: 202612132312
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 13 Dec 2026 07:42 UTC
+! Last modified: 13 Dec 2026 23:12 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -505,6 +505,7 @@ pogoda.com###mapa-loc-shared
 thepage.ua###material-content > .w-full[class*="bg-grey-"]
 nim.ru###mc-login
 publy.ru###md_author__labelshared
+russianfood.com###memo
 newssky.com.ua###menu-straniczy > li > a[href][target="_blank"]
 cameralabs.org###menulogin
 denzadnem.com.ua###mesendzhery
@@ -769,7 +770,7 @@ beauty.ua##.article-instagram
 mtt.ru##.article-layout__share
 pogliad.ua##.article-left-button-share
 wtftime.ru##.article-like-mobile
-snob.ru##.article-links-block__tg
+snob.ru##.article-links-block
 euro-football.ru##.article-meta__share-title
 novayagazeta.ru##.article-recommendations-block + div:last-child
 sobesednik.ru##.article-section > article ~ div > .row > .text-left > .d-none
@@ -891,6 +892,7 @@ hvylya.net##.b__share--buttons
 politeka.net##.b__share-buttons
 gazeta.press,gazeta.ru##.b_header-social
 actualcomment.ru##.b_top__sitename_socnet
+russianfood.com##.banner
 reporter.ua##.banner > a[href^="https://t.me/"]
 vgoru.org##.banner--telegram
 unian.info,unian.net,unian.ua##.banner-fb
@@ -4873,6 +4875,7 @@ livesx.online###go_top_absolute
 kinoafisha.ua###goodbye-box
 gafki.ru,tapochek.net###gotop
 kingisepp-today.ru,xn----etbbecbrbp5ahkja1ae7v.xn--p1ai###gritter-notice-wrapper
+comss.ru###gsrc
 lrepacks.net###header .donate
 master-css.com###header1 > h2 > span
 9111.ru###headerTopAsk
@@ -5086,6 +5089,7 @@ twitch.tv###twilight-sticky-footer-root
 anti-malware.ru###unisender-subscribe-form
 korsars.pro###upbutton
 gdebenz.ru###upd-banner
+pravda.com.ua###upq-host
 24tv.ua,football24.ua,zaxid.net###user-vote-trigger
 moscatalogue.net###user_disclaimer
 zismo.biz###vk_popup_popup
@@ -5718,7 +5722,7 @@ sil.media##.header-help-container
 radojuva.com.ua##.header-image-container
 besplatnyeprogrammy.net##.header-inner > .pull-right
 hi-tech.ua##.header-login
-meestposhta.com.ua##.header-promo
+meestposhta.com.ua,sport.ua##.header-promo
 hdrezka.pl##.header-subscr-btn
 officelife.media##.header-top__subs
 stopcor.org##.headerMobileMenu_donate
@@ -6189,6 +6193,7 @@ sport-express.net,sport-express.ru##.se-footer-icons__youtube
 sport-express.net,sport-express.ru##.se-footer-mailing
 car.ru##.search-example
 lk.rt.ru##.season_theme_after_mobile
+epravda.com.ua##.section_mailing
 pravda.com.ua#?#.section_news_list_wrapper > .article_news_list:-abp-has(> .section_ranok)
 pravda.com.ua##.section_ranok
 flashscore.com.ua,flashscore.ua,flashscorekz.com,livescore.in##.selfPromo__box--apps
@@ -7760,13 +7765,20 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+mult-fan.tv###RKN
+russianfood.com###bigBanner
 www.kinopoisk.ru###modal-container > [class*="styles_root_"] ~ div:not([class^="styles_modal_"]):not([class^="styles_overlay_"]):not([class^="styles_touch"]):not([class^="styles_closeArea"])
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
 www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, video[x-webkit-airplay])
 knigavuhe.org##+js(remove-node-text, script, "Shadow)
 knigavuhe.org##.-recreativ
+snob.ru##.article__content__bottom-ad
+comss.ru##.comss-antigravity-snow:style(max-width: 100% !important)
+snob.ru##.in-content-ad-slot
+hibiny.ru##.lenta_pca
 gamegpu.com##.vendor-banner-container
 2gis.*##+js(set-local-storage-item, onboarding_shown_aiAgentOnboarding, true)
+russianfood.com##img[src*="/images/blg."]
 ya.*,yandex.*##.SerpListFeature > [class*="SerpFeature"] ~ :not([class*="SerpFeature"]):style(display: none !important)
 ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
 ya.ru,yandex.ru,yandex.*##.DirectFeature
@@ -7774,7 +7786,15 @@ ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
 !
 ! сетевые правила
 ! news
+$removeparam=ref,domain=russianfood.com
+$removeparam=token,domain=russianfood.com
 /akod0p?$third-party,xmlhttprequest
+||cdn.nemedia.codes/js/player/*/main.js
+||hibiny.ru/js/adfox_
+||hibiny.ru/js/scripts_floorad.js
+||russianfood.com/*/ad_banner_
+||russianfood.com/images/blg.
+||russianfood.com/rt/rt_all.js
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
 ! Сюда попадают аккуратно оформленные и не выбивающиеся из общего оформления
