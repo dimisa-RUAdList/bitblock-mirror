@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: YW2Dz1ZjneiiqUvPS321fQ
-! Version: 202612132312
+! Checksum: CO4oQFe0m4y+NuEKpwirLQ
+! Version: 202612141042
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 13 Dec 2026 23:12 UTC
+! Last modified: 14 Dec 2026 10:42 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -4413,6 +4413,7 @@ _app_promo$domain=7themes.su|wallscloud.net
 ||club-nobles.ru/players/
 ||commento.pravda.com.*/comentario.js
 ||comments.ua^*/ukrnet_kinoafisha.php
+||comss.ru/js/comss-header-snow.js
 ||comx.life/templates/Default/images/app.png
 ||console.cloud.google.com^*/emergencies
 ||cont.ws/ajax/promo.php
@@ -6223,6 +6224,7 @@ pikabu.ru##.sidebar-block-links__footer
 pikabu.ru##.sidebar-block-links__group ~ .sidebar-block-links__group
 rempc.by##.sidebar-block.banner
 pikabu.ru##.sidebar-block_no-padding
+pikabu.ru##.sidebar-game
 raenza.ru#?#.sidebar-island:-abp-has(> .heading-primary:-abp-contains(реклама))
 vc.ru##.sidebar-plus-ai-promo
 podillyanews.com##.sidebar-weather
@@ -6759,6 +6761,7 @@ pikabu.ru##article:not([data-author-name="PikabuGames"]) ~ article[data-author-n
 livejournal.com##article[class*="entryunit--feedpromo"]
 rambler.ru#?#article[id][class] > div:first-child > div:first-child + div > div:only-child > div:first-child + div:last-child:-abp-has(> div > div:empty)
 livejournal.com##article[id^="b-friendstimes-item-ad-"]
+pikabu.ru#?#aside > .sidebar-block:-abp-has(.sidebar-game)
 100pdf.club##aside > .widget_search ~ .widget_text
 app2top.ru##aside > [class^="vacancies"]
 zarlit.com##aside > nav ~ div
