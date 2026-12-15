@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: jpzxxDtLYrcuDAad8N9WPQ
-! Version: 202612141742
+! Checksum: s2p7wZP972VLniAQEHiuEg
+! Version: 202612150752
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 14 Dec 2026 17:42 UTC
+! Last modified: 15 Dec 2026 07:52 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -2724,7 +2724,6 @@ mobile-review.com##.upper__social > a[href^="http"]:not([href*="mobile-review.co
 prk.city##.uptolike-div
 ivi.ru##.userButtons__item_share
 partnerkin.com##.vac_telegram
-varlamov.ru##.varlamovSocials
 tribuna.kr.ua##.vc_align_left
 moika78.ru#?#.vc_row_inner:-abp-has(> .vc_column_inner > div > .wpb_wrapper .addtoany_list)
 vashdosug.ru##.vd-header__share > [class]
@@ -5357,7 +5356,6 @@ ixbt.com##.block__recommend
 relizua.com##.block_cont > noindex
 texterra.ru##.blog-popup-block
 mirtesen.ru##.blog-post__subscribe
-varlamov.ru##.blog__footer_wrap:first-child
 bookmate.com##.bm-document-meta-apps
 bookmate.com##.bm-document-readers
 habr.com##.bmenu_inner
@@ -7774,29 +7772,47 @@ mult-fan.tv###RKN
 russianfood.com###bigBanner
 www.kinopoisk.ru###modal-container > [class*="styles_root_"] ~ div:not([class^="styles_modal_"]):not([class^="styles_overlay_"]):not([class^="styles_touch"]):not([class^="styles_closeArea"])
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 > span + span + span + span)
+vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
 www.kinopoisk.ru##+js(prevent-addEventListener, /canplay|loadeddata|playing|timeupdate/, '', elements, video[x-webkit-airplay])
 knigavuhe.org##+js(remove-node-text, script, "Shadow)
 knigavuhe.org##.-recreativ
 www.kinopoisk.ru##.adfox-slot
 snob.ru##.article__content__bottom-ad
+varlamov.me##.bnr
 comss.ru##.comss-antigravity-snow:style(max-width: 100% !important)
 snob.ru##.in-content-ad-slot
 hibiny.ru##.lenta_pca
+livejournal.com##.rb-post__after-banner
+livejournal.com##.rb-post__aside-banner
 ya.ru##.rythm-feed-ssr
+varlamov.me##.varlamovBanner
 gamegpu.com##.vendor-banner-container
 2gis.*##+js(set-local-storage-item, onboarding_shown_aiAgentOnboarding, true)
+livejournal.com##div[class$="_banner"]
+livejournal.com##div[class*="_ad "][class$="_ad"]
+livejournal.com##div[class*="_billboard"]
+livejournal.com##div[data-ad-anchor]
 wifigid.ru##div[style="min-height: 250px;"]
+livejournal.com##div[style^="--ad-groove"]
 russianfood.com##img[src*="/images/blg."]
 ya.*,yandex.*##.SerpListFeature > [class*="SerpFeature"] ~ :not([class*="SerpFeature"]):style(display: none !important)
 ya.ru,yandex.ru,yandex.*##.AdvSnippetFeature
 ya.ru,yandex.ru,yandex.*##.DirectFeature
 ya.ru,yandex.ru,yandex.*##.Skeleton_type_ad_search
 !
+! livejournal.com soc
+livejournal.com##.aentry-interaction-bar__share
+livejournal.com##.rb-footer__social
+livejournal.com##[aria-label="Поделиться"]
+! livejournal.com an
+livejournal.com##.rb-notices
+livejournal.com##[aria-label="Уведомление об использовании cookie"]
+!
 ! сетевые правила
 ! news
 $removeparam=ref,domain=russianfood.com
 $removeparam=token,domain=russianfood.com
-/akod0p?$third-party,xmlhttprequest
+/papk1bctlkst?$third-party,xmlhttprequest
 /plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
 @@||t-static.ru/*/Sharer.js$script,domain=t-j.ru
 ||cdn.nemedia.codes/js/player/*/main.js
@@ -8969,7 +8985,6 @@ mobi24.net#@#a[href^="https://www.mobi24.net/"]
 /shareit.js
 /shareon.iife.js
 /shareon.min.css
-/sharer.js
 /sharethis-buttons.js
 /sharethis.js
 /shareThisIcons.png
@@ -19185,7 +19200,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||iconspedia.com/icon/$image,~third-party
 @@||inscience.news/svc/getscript.aspx$script,~third-party
 @@||instagram.com/p/$subdocument,third-party
-@@||jsdelivr.net/npm/sharer.js
 @@||kinogoo.cc/engine/classes/min/index.php$~third-party,xmlhttprequest
 @@||livesicilia.it/wp-content/plugins/digistream/digiplayer/js/videojs-share.min.js?$script,~third-party
 @@||login.kataweb.it^*/sprite-social.png
