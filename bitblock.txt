@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: ianKSxsrDgJJZr7ALFjCIg
-! Version: 202612160332
+! Checksum: iMCeLE8nldzT8oIQUrDFYg
+! Version: 202612161442
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 16 Dec 2026 03:32 UTC
+! Last modified: 16 Dec 2026 14:42 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -5182,6 +5182,7 @@ one.ua##.alert-secondary
 proekt.media##.alerts
 gecid.com##.alogo > .lleft ~ *
 artlebedev.ru##.als-cookie-button
+amd.online##.am-omega-sale-slot
 telegraf.news##.ancr-sticky
 meteonova.ru##.android
 userstyles.org##.android_button_banner
@@ -7769,11 +7770,15 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 ! косметические правила и скриплеты
 ! news
 vk.com,vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~ span > span + span + span)
+rbc.ru##+js(set-attr, .sidebar a.info-block-title[href*="?from="], target, true)
 varlamov.me##.bnr
+livejournal.com##.layout__rail
 livejournal.com##.rb-post__after-banner
 livejournal.com##.rb-post__aside-banner
 ya.ru##.rythm-feed-ssr
 varlamov.me##.varlamovBanner
+sovsport.ru##a[class*="_btn"][target="_blank"][style*="--button-bg:"]
+amd.online##body > .amd-cards-modal-overlay
 livejournal.com##div[class$="_banner"]
 livejournal.com##div[class*="_ad "]:style(min-height: 0 !important)
 livejournal.com##div[class*="_ad "][class$="_ad"]
@@ -7782,6 +7787,7 @@ livejournal.com##div[class*="_billboard"]
 livejournal.com##div[data-ad-anchor]
 livejournal.com##div[style^="--ad-groove"]
 yummy-ani.me,yummyani.me##img[src^="/assets/AdBlock"]
+rbc.ru##video:remove-attr(autoplay)
 !
 ! livejournal.com soc
 livejournal.com##.aentry-interaction-bar__share
@@ -7797,6 +7803,7 @@ livejournal.com##[aria-label="Уведомление об использован
 /papk1bctlkst?$third-party,xmlhttprequest
 /plugins/kinobalancer/assets/front/*/otvetai$media,~third-party
 @@||t-static.ru/*/Sharer.js$script,domain=t-j.ru
+||amd.online/templates/*/js/omega-banner.js
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
 ! Сюда попадают аккуратно оформленные и не выбивающиеся из общего оформления
