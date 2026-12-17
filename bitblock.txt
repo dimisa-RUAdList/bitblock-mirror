@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: egbRbxPtu12oXDlAC1PdJA
-! Version: 202612171512
+! Checksum: H8b3uelEyJA3LEz/DpAp4Q
+! Version: 202612171942
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 17 Dec 2026 15:12 UTC
+! Last modified: 17 Dec 2026 19:42 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -894,6 +894,7 @@ gazeta.press,gazeta.ru##.b_header-social
 actualcomment.ru##.b_top__sitename_socnet
 russianfood.com##.banner
 reporter.ua##.banner > a[href^="https://t.me/"]
+absatz.media##.banner--social
 vgoru.org##.banner--telegram
 unian.info,unian.net,unian.ua##.banner-fb
 moe-belgorod.ru,moe-kursk.ru,moe-lipetsk.ru,moe-online.ru,moe-tambov.ru##.banner-lip-tg
@@ -4382,6 +4383,7 @@ _app_promo$domain=7themes.su|wallscloud.net
 ||asus.com^*/banner/
 ||aum.news/themes/default/inc/t3-assets/
 ||auth-ac.vkplay.ru/api/*/autologin/
+||auth.rambler.ru/sdk/autologin.js
 ||author.today/api/*/placements
 ||auto.mail.ru^*/typescript/block-audio-desktop.js
 ||auto.ru/-/ajax/desktop/getPromoPopup/
