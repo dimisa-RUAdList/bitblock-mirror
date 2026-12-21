@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: ePmm07+JTI170Gb1ZprUCw
-! Version: 202612210642
+! Checksum: Vv+ITTIxIG6oVAFTlLHx/Q
+! Version: 202612211612
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 21 Dec 2026 06:42 UTC
+! Last modified: 21 Dec 2026 16:12 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1123,7 +1123,10 @@ mmo13.ru##.div_social
 trashbox.ru##.div_subcaption2_subs
 chaynikam.info##.divsocs
 uakino.best##.dle_b_telegram
-inform-progulka.by##.dmi-menu-social
+yakutia-daily.ru##.dmi-action-user
+inform-progulka.by,yakutia-daily.ru##.dmi-menu-social
+edersaas.ru,sakha-sire.ru,yakutia-daily.ru##.dmi-news-readuson
+edersaas.ru##.dmi-news-share
 sportkp.ru##.dna-share-buttons
 kommersant.ru##.doc-social-networks__wrapper
 meddaily.ru##.doctor_block ~ table[width]
@@ -4710,7 +4713,7 @@ _app_promo$domain=7themes.su|wallscloud.net
 ||yandex.*maps/api/discoveryFeed/
 ||yandex.*maps/api/ugc/getFriendsSuggest?
 ||yastatic.net/*/gdpr/popup/
-||yastatic.net/*promozavr$domain=disk.yandex.*|disk.yandex.ru|docs.yandex.*|docs.yandex.ru
+||yastatic.net/*promozavr$domain=docs.yandex.*|docs.yandex.ru
 ||yastatic.net/s3/home/logos/doodle/$domain=ya.ru
 ||yastatic.net/yandex-video-player-iframe-api-bundles/*&from=kinopoisk&$subdocument,domain=www.kinopoisk.ru
 ||yastatic.net^*/widget_ya.js
@@ -7516,6 +7519,7 @@ disk.yandex.ru,disk.yandex.*##div[class*="ownloadMobileQ"]
 disk.yandex.ru,disk.yandex.*,docs.yandex.ru,docs.yandex.*##.InfoSpace__Button
 disk.yandex.ru,disk.yandex.*,docs.yandex.ru,docs.yandex.*##.InfoSpace_discount
 disk.yandex.ru,disk.yandex.*,docs.yandex.ru,docs.yandex.*##a.InfoSpace[href^="https://360.yandex."][href*="/premium-plans"]:style(pointer-events: none !important)
+disk.yandex.ru,disk.yandex.*,docs.yandex.ru,docs.yandex.*##div[class*="space-promo-block-module__block-"]
 disk.yandex.ru,disk.yandex.*,mail.yandex.ru,mail.yandex.*##.Base-Onboarding
 dzen.ru##div.Popup2[class*="city-question__tooltip"]
 dzen.ru##div.Popup2[class*="extra-trap-geolocation__tooltip"]
@@ -7665,6 +7669,7 @@ mail.ru##div[class^="tg"][class*="-wrapper "]
 www.kinopoisk.ru##div[class^="toaster-container"]
 www.kinopoisk.ru##div[id^="af-"][style^="width:"][style*="height:"][style$="px;"]
 mail.ru##div[id^="mailru"]
+www.kinopoisk.ru##div[style*="--rtb-ssr-"]
 www.kinopoisk.ru##iframe[src*="kinopoisk-ru.clstorage.net/"]
 mail.*##.tv-widget [class^="vk-video"]
 mail.*##.tv-widget [class^="vk-video"] {remove:true;}
@@ -7773,8 +7778,19 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 !
 ! косметические правила и скриплеты
 ! news
+edersaas.ru,sakha-sire.ru##.ad-block-post
+sakha-sire.ru,yakutia-daily.ru##.dmi-ads
+sakha-sire.ru##.dmi-ads-header
+appstorrent.ru##.plain-wrap-row
+appstorrent.ru##.view-strip
+disk.yandex.*##.root_with-right-column:style(--right-column-width: inherit !important)
+disk.yandex.ru,disk.yandex.*##aside[class^="right-column-module__rightColumn-"]
 sports.ru##div[class^="navigation"][class*="banner"]
+yakutia-daily.ru##div[style="min-height: 320px"]
+yandex.*###content-feed
 yandex.*##.content-feed-ssr
+yandex.*##.promo-fab
+yandex.*##div[class^="main-home-"][class$="__wrapper"]
 !
 ! livejournal.com soc
 livejournal.com##.aentry-interaction-bar__share
@@ -7788,6 +7804,7 @@ livejournal.com##[aria-label="Уведомление об использован
 ! news
 /ad-rotator/pause-roll.json
 ||net-teaser.com^$third-party
+||yandex.*=globalbar_$document,removeparam=from
 ||zimoyzharko.org^$third-party
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
