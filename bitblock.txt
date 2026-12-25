@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: JS2Vwc+OKouKfdAwXr1LXA
-! Version: 202612250702
+! Checksum: hGDvpgXOy0C8t17SdI/mMg
+! Version: 202612251442
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 25 Dec 2026 07:02 UTC
+! Last modified: 25 Dec 2026 14:42 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -4884,6 +4884,7 @@ autovisio.com.ua###globallasttd > div[class$="-block"] + div[style^="padding:250
 kinogo-hd.net###go_top
 livesx.online###go_top_absolute
 kinoafisha.ua###goodbye-box
+kanaldim.tv,uatv.ua###google-preferred-btn
 gafki.ru,tapochek.net###gotop
 kingisepp-today.ru,xn----etbbecbrbp5ahkja1ae7v.xn--p1ai###gritter-notice-wrapper
 comss.ru###gsrc
@@ -5879,6 +5880,7 @@ techinsider.ru##.mascot-spec-project_name_mascot
 mastergrad.com##.master-compitition
 riatomsk.ru##.master-notice
 khl.ru##.mastercard
+overclockers.ru##.material-google-favorites
 sports.ru##.material-list__item[data-control="Common.AnalyticsWatch"]
 fishki.net##.max-button
 baltanews.city,barnews.city,bilopillia.city,bilyayivka.city,chernihiv.city,chortkiv.city,dobronews.city,drohobych.city,energodar.city,fastivnews.city,gylyajpole.city,hadiach.city,haisyn.city,hlukhiv.city,horodok.city,izmacity.com,kagarlyk.city,kalushnews.city,kalynivka.city,kavun.city,kitsman.city,konotop.city,kremenets.city,kuma.city,lozova.city,mltpl.city,netishyn.city,nikopol.city,nizhyn.city,novakahovka.city,novograd.city,nsirogozy.city,oretsk.city,pereiaslav.city,petropavlivka.city,popasnaya.city,primorka.city,rakhiv.city,sarnynews.city,shostkanews.city,skadovsk.city,slavuta.city,starkon.city,susidy.city,svatove.city,thegard.city,tira.city,toretsk.city,troyitske.city,volnovakha.city,volodymyrets.city,yuzhkanews.city,zhmerynka.city,zoloto.city##.mc-yt-link
@@ -7774,15 +7776,21 @@ vk.ru#?##spa_layout_content > div[style*="--vkui--z_index_popout"]:-abp-has(h2 ~
 lenta.news,lenta.ru##._branded
 tvzavr.ru##.ablock-container
 kinoafisha.info##.bottomVideoSlot
-appstorrent.ru##.info-slot
-appstorrent.ru##.note-shell-row
+appstorrent.ru##.info-sheet-row
+sports.ru##.match-card-broadcast-button__logo[alt="KINOPOISK"]
 kosht.media##.rek
+mt.today##a[href*="wildberries.ru/"]:style(pointer-events: none !important; text-decoration: none !important; color: inherit !important)
+appstorrent.ru##article > .right > div > a[target="_blank"]
+rutube.ru##div[class*="home-promo-animation-module_"]
 lenta.news,lenta.ru##div[class*="magnit-widget"]
 wildberries.ru,wildberries.*##div[class*="-bnr"]
 !
 ! сетевые правила
 ! news
 ||freeradio.com.ua/wp-content/*.cta-popup.min.
+||github.com^$document,removeparam=email_source
+||github.com^$document,removeparam=email_token
+||github.com^$document,removeparam=notification_id
 ||tailvpn.app^$popup,domain=~appstorrent.ru.recidiv
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
