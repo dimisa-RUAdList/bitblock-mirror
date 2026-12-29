@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: 6+DOscBpc1GutTJWan85Wg
-! Version: 202612291103
+! Checksum: 03AN8ijT/Us2QpR6s6WZ/A
+! Version: 202612291842
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 29 Dec 2026 11:03 UTC
+! Last modified: 29 Dec 2026 18:42 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -1102,6 +1102,7 @@ ukrsport.pro##.cs-social
 banker.ua##.cs_telegram-container
 computerra.ru##.cta-row
 rbc.ru##.cta-social-block
+autonews.ru##.cta-socials-block
 bzh.life##.cta-subscribe
 topgir.com.ua##.custom-html-widget > blockquote
 informator.ua#?#.custom-widget:-abp-has([href^="https://invite.viber.com/"])
@@ -7788,8 +7789,13 @@ tass.ru##div[class^="DesktopLayout_sticky_in_column_"]
 ! news
 vk.ru#?##spa_layout_content > div[style="z-index: 1100;"]:-abp-has(h2 > span + span)
 kutv.ru##+js(abort-on-stack-trace, HTMLVideoElement.prototype.play, filterAndSortMediaOptions)
+ku66.ru##+js(set-cookie, ku66.ru, false)
+championat.com,championat.ru##.mc-banner
+radikal.host##.rh-iv-banner
 ku66.ru##[data-ad-load-state]
+ixbt.com,ixbt.games,ixbt.pro##[data-unit]
 ku66.ru##div[class*="hidden"] > .relative.block
+ixbt.com,ixbt.games,ixbt.pro##div[data-adv-box]
 !
 ! сетевые правила
 ! news
