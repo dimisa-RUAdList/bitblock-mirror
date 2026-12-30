@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: CHg7GfU+UjQS3mcUmsDPNg
-! Version: 202612301352
+! Checksum: TC7HnDtr4YoAa+DpMAxapQ
+! Version: 202612302322
 ! Title: RU AdList: BitBlock + Fanboy's General
-! Last modified: 30 Dec 2026 13:52 UTC
+! Last modified: 30 Dec 2026 23:22 UTC
 ! Expires: 2 days (фильтр обновляется автоматически каждые 2 дня)
 ! Homepage: https://forums.lanik.us/viewforum.php?f=102
 !
@@ -4894,6 +4894,7 @@ autovisio.com.ua###globallasttd > div[class$="-block"] + div[style^="padding:250
 kinogo-hd.net###go_top
 livesx.online###go_top_absolute
 kinoafisha.ua###goodbye-box
+iphones.ru###google-favorites
 kanaldim.tv,uatv.ua###google-preferred-btn
 gafki.ru,tapochek.net###gotop
 kingisepp-today.ru,xn----etbbecbrbp5ahkja1ae7v.xn--p1ai###gritter-notice-wrapper
@@ -7797,6 +7798,7 @@ ku66.ru##[data-ad-load-state]
 ixbt.com,ixbt.games,ixbt.pro##[data-unit]
 ku66.ru##div[class*="hidden"] > .relative.block
 ixbt.com,ixbt.games,ixbt.pro##div[data-adv-box]
+dzen.ru,sportsdzen.ru##div[data-testid="story-prediction-banner"]
 www.ixbt.com##html:not([data-design="classic"]) > body:style(background-color: inherit !important)
 www.ixbt.com##html[data-design="classic"] > body:style(background-color: #ffffff !important)
 !
@@ -7808,6 +7810,7 @@ www.ixbt.com##html[data-design="classic"] > body:style(background-color: #ffffff
 ||ixbt.su/ixbt-images/
 ||ku66.ru/api/ads/
 ||ku66.ru/uploads/ads/
+||www.rambler.ru/creative/*.webp|$xmlhttprequest
 !
 ! - Филиал Adblock Warning Removal List ---------------------------------------
 ! Сюда попадают аккуратно оформленные и не выбивающиеся из общего оформления
